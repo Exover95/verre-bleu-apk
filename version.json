@@ -1,0 +1,13 @@
+{
+ "code": 65,
+ "version": "0.6.16",
+ "apk": "https://raw.githubusercontent.com/Exover95/verre-bleu-apk/main/verre-bleu-natif.apk",
+ "sha256": "421f77fe43dd4ec2c8b6067dff3b3f6396643c2f213c6f5b6d23f4bf4ed706e3",
+ "notes": "Musique sur cet appareil, bouton « Site complet »",
+ "details": [
+  "Musique : écouter sur « Cet appareil » (la tablette ou le téléphone où tu es), choisi dans « Sur quelles enceintes ? ».",
+  "Musique au téléphone : onglets en icônes, pochette à côté du titre, bande « enceintes · Changer » pleine largeur.",
+  "Télécharger : bouton « Site complet » qui ouvre le site de Downtify ; texte d'aide court sur les petits écrans.",
+  "Transports : un même départ n'apparaît plus deux fois."
+ ]
+}

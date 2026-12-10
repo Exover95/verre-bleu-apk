@@ -1,0 +1,12 @@
+{
+ "code": 75,
+ "version": "0.6.26",
+ "apk": "https://raw.githubusercontent.com/Exover95/verre-bleu-apk/main/verre-bleu-natif.apk",
+ "sha256": "a04c8e6c71e72af26e87e57145ca7fd8637a1d9c7102ad23b3488f6ebba5e8bd",
+ "notes": "Dock plus léger, petites corrections",
+ "details": [
+  "Tablettes lentes : le dock est gardé en image (ses ombres et halos ne sont plus recalculés à chaque image), aspect inchangé.",
+  "Boutons rapides : « Indisponible » n'est plus coupé sur les tuiles étroites.",
+  "Transports : la pastille de l'en-tête affiche « maintenant » au lieu de « dans maintenant »."
+ ]
+}

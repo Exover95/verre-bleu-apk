@@ -1,16 +1,13 @@
 {
- "code": 76,
- "version": "0.6.27",
+ "code": 77,
+ "version": "0.6.28",
  "apk": "https://raw.githubusercontent.com/Exover95/verre-bleu-apk/main/verre-bleu-natif.apk",
- "sha256": "d2eaad4155fe2eb3d069a9df04c42b7345a366e64eaadd44698acf1d5323403e",
- "notes": "Pièces refaites, fiches automatiques, détecteur de fumée",
+ "sha256": "31057c8e4c179c1a70a8002f0e5899fa9b84c0c038fa76fe64815d6c60d0fea4",
+ "notes": "Sécurité : seulement la sécurité ; piles « Ok vu »",
  "details": [
-  "Pièces : une pièce à la fois, liste des pièces par étage (point jaune = lumière allumée, bleu = volet ouvert), lumières en tuiles, prises avec interrupteur (prises à code en bas), volets ▲■▼ à côté du nom.",
-  "Pièces au téléphone : flèches ◀ ▶ ou glisser de côté ; toucher le nom ouvre le menu de toutes les pièces.",
-  "Fiche automatique : toucher n'importe quel appareil ouvre sa fiche.",
-  "Ajouter un appareil : Zigbee, Wi-Fi, Tuya, Matter ; 17 types reconnus ; appui long pour renommer et changer de pièce.",
-  "Détecteur de fumée : état, pile, panne, encrassement, « Lancer un test », « Arrêter la sirène », alertes.",
-  "Musique → Cet appareil : le son vient directement de Music Assistant (plus par Home Assistant).",
-  "Textes qui étaient coupés en Grandes cartes et au téléphone réparés."
+  "Carte et page Sécurité : seulement ouvertures, fumée, capteurs de sécurité ; plus de piles ni de pannes.",
+  "Cloche : piles à changer dans « À faire » avec « Ok vu » (vaut pour tous les écrans, jusqu'au changement de pile).",
+  "Cloche : nouvelle rubrique « Pannes et entretien » (chaudière, sauvegarde, capteurs qui ne répondent plus).",
+  "La batterie de la maison n'est plus jamais comptée comme une pile."
  ]
 }

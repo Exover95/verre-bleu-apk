@@ -1,5 +1,11 @@
 # Verre bleu natif : historique des versions
 
+## 0.6.28 (17/12/2026)
+- Carte et page Sécurité : seulement ouvertures, fumée, capteurs de sécurité ; plus de piles ni de pannes.
+- Cloche : piles à changer dans « À faire » avec « Ok vu » (vaut pour tous les écrans, jusqu'au changement de pile).
+- Cloche : nouvelle rubrique « Pannes et entretien » (chaudière, sauvegarde, capteurs qui ne répondent plus).
+- La batterie de la maison n'est plus jamais comptée comme une pile.
+
 ## 0.6.27 (16/12/2026)
 - Pièces : une pièce à la fois, liste des pièces par étage (point jaune = lumière allumée, bleu = volet ouvert), lumières en tuiles, prises avec interrupteur (prises à code en bas), volets ▲■▼ à côté du nom.
 - Pièces au téléphone : flèches ◀ ▶ ou glisser de côté ; toucher le nom ouvre le menu de toutes les pièces.

@@ -1,5 +1,14 @@
 # Verre bleu natif : historique des versions
 
+## 0.6.27 (16/12/2026)
+- Pièces : une pièce à la fois, liste des pièces par étage (point jaune = lumière allumée, bleu = volet ouvert), lumières en tuiles, prises avec interrupteur (prises à code en bas), volets ▲■▼ à côté du nom.
+- Pièces au téléphone : flèches ◀ ▶ ou glisser de côté ; toucher le nom ouvre le menu de toutes les pièces.
+- Fiche automatique : toucher n'importe quel appareil ouvre sa fiche.
+- Ajouter un appareil : Zigbee, Wi-Fi, Tuya, Matter ; 17 types reconnus ; appui long pour renommer et changer de pièce.
+- Détecteur de fumée : état, pile, panne, encrassement, « Lancer un test », « Arrêter la sirène », alertes.
+- Musique → Cet appareil : le son vient directement de Music Assistant (plus par Home Assistant).
+- Textes qui étaient coupés en Grandes cartes et au téléphone réparés.
+
 ## 0.6.26 (10/12/2026)
 - Tablettes lentes : le dock est gardé en image (ses ombres et halos ne sont plus recalculés à chaque image), aspect inchangé.
 - Boutons rapides : « Indisponible » n'est plus coupé sur les tuiles étroites.

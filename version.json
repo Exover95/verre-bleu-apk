@@ -1,12 +1,16 @@
 {
- "code": 75,
- "version": "0.6.26",
+ "code": 76,
+ "version": "0.6.27",
  "apk": "https://raw.githubusercontent.com/Exover95/verre-bleu-apk/main/verre-bleu-natif.apk",
- "sha256": "a04c8e6c71e72af26e87e57145ca7fd8637a1d9c7102ad23b3488f6ebba5e8bd",
- "notes": "Dock plus léger, petites corrections",
+ "sha256": "d2eaad4155fe2eb3d069a9df04c42b7345a366e64eaadd44698acf1d5323403e",
+ "notes": "Pièces refaites, fiches automatiques, détecteur de fumée",
  "details": [
-  "Tablettes lentes : le dock est gardé en image (ses ombres et halos ne sont plus recalculés à chaque image), aspect inchangé.",
-  "Boutons rapides : « Indisponible » n'est plus coupé sur les tuiles étroites.",
-  "Transports : la pastille de l'en-tête affiche « maintenant » au lieu de « dans maintenant »."
+  "Pièces : une pièce à la fois, liste des pièces par étage (point jaune = lumière allumée, bleu = volet ouvert), lumières en tuiles, prises avec interrupteur (prises à code en bas), volets ▲■▼ à côté du nom.",
+  "Pièces au téléphone : flèches ◀ ▶ ou glisser de côté ; toucher le nom ouvre le menu de toutes les pièces.",
+  "Fiche automatique : toucher n'importe quel appareil ouvre sa fiche.",
+  "Ajouter un appareil : Zigbee, Wi-Fi, Tuya, Matter ; 17 types reconnus ; appui long pour renommer et changer de pièce.",
+  "Détecteur de fumée : état, pile, panne, encrassement, « Lancer un test », « Arrêter la sirène », alertes.",
+  "Musique → Cet appareil : le son vient directement de Music Assistant (plus par Home Assistant).",
+  "Textes qui étaient coupés en Grandes cartes et au téléphone réparés."
  ]
 }

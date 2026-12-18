@@ -1,13 +1,13 @@
 {
- "code": 77,
- "version": "0.6.28",
+ "code": 78,
+ "version": "0.6.29",
  "apk": "https://raw.githubusercontent.com/Exover95/verre-bleu-apk/main/verre-bleu-natif.apk",
- "sha256": "31057c8e4c179c1a70a8002f0e5899fa9b84c0c038fa76fe64815d6c60d0fea4",
- "notes": "Sécurité : seulement la sécurité ; piles « Ok vu »",
+ "sha256": "19231b96756e9167e2ae54a7757d87bae6f96f60f57f023f818e916de4542049",
+ "notes": "Annonces à 60 % ; voix Google sur les tablettes",
  "details": [
-  "Carte et page Sécurité : seulement ouvertures, fumée, capteurs de sécurité ; plus de piles ni de pannes.",
-  "Cloche : piles à changer dans « À faire » avec « Ok vu » (vaut pour tous les écrans, jusqu'au changement de pile).",
-  "Cloche : nouvelle rubrique « Pannes et entretien » (chaudière, sauvegarde, capteurs qui ne répondent plus).",
-  "La batterie de la maison n'est plus jamais comptée comme une pile."
+  "Annonces : le volume de l'enceinte est mis à 60 % le temps du message puis remis comme avant (même enceinte coupée).",
+  "Les annonces passent par Home Assistant : elles marchent d'où que tu sois.",
+  "Voix de la tablette : même voix que les enceintes Google, phrases enregistrées à l'avance (marche même sans Internet).",
+  "Une nouvelle phrase de la maison est enregistrée dès qu'elle est ajoutée."
  ]
 }

@@ -1,5 +1,11 @@
 # Verre bleu natif : historique des versions
 
+## 0.6.29 (18/12/2026)
+- Annonces : le volume de l'enceinte est mis à 60 % le temps du message puis remis comme avant (même enceinte coupée).
+- Les annonces passent par Home Assistant : elles marchent d'où que tu sois.
+- Voix de la tablette : même voix que les enceintes Google, phrases enregistrées à l'avance (marche même sans Internet).
+- Une nouvelle phrase de la maison est enregistrée dès qu'elle est ajoutée.
+
 ## 0.6.28 (17/12/2026)
 - Carte et page Sécurité : seulement ouvertures, fumée, capteurs de sécurité ; plus de piles ni de pannes.
 - Cloche : piles à changer dans « À faire » avec « Ok vu » (vaut pour tous les écrans, jusqu'au changement de pile).

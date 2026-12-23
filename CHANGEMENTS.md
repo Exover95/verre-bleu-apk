@@ -1,5 +1,10 @@
 # Verre bleu natif : historique des versions
 
+## 0.6.31 (23/12/2026)
+- Routines : une carte par thème, une ligne par automatisme (nom court, phrase simple, dernière fois).
+- Routines : bouton vert « Activée » ou rouge « Désactivée » sur chaque ligne.
+- Routines : toucher le nom ouvre l'explication complète.
+
 ## 0.6.30 (23/12/2026)
 - Portail : « S'ouvre… » / « Se ferme… » en orange pendant le mouvement, « Ouvert » en rouge clignotant.
 - Accueil, Sécurité : s'il y a une alerte, sa cause prend la place de Volets.

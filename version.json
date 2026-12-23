@@ -1,13 +1,14 @@
 {
- "code": 82,
- "version": "0.6.33",
+ "code": 83,
+ "version": "0.6.34",
  "apk": "https://raw.githubusercontent.com/Exover95/verre-bleu-apk/main/verre-bleu-natif.apk",
- "sha256": "dc191d81e619bcd32086945f9fabde150708badd32980bf068a5d5c73ae517f0",
- "notes": "Énergie : la maison et les pièces",
+ "sha256": "25bc61dbcacb430c33d3a23471436bbbba308c9068bb201365a7bb315a96032f",
+ "notes": "Énergie : câbles dégagés, courbe du jour sous la maison",
  "details": [
-  "Énergie : ta maison au milieu (jour et nuit), solaire, réseau EDF et batterie d'un côté, les pièces de l'autre.",
-  "Énergie : largeur et vitesse des flux selon la puissance ; flux inversé pour la revente à EDF et la charge de la batterie.",
-  "Énergie : bouton Puissance / Coût ; toucher une pièce montre tous ses appareils mesurés.",
-  "Énergie : une prise de mesure ajoutée depuis l'appli s'affiche toute seule dans sa pièce."
+  "Énergie : les câbles ne se recouvrent plus ; « Non mesuré » part plus bas sur l'anneau.",
+  "Énergie (tablette, iPad) : la courbe « Aujourd'hui » est dans la grande carte, sous la maison.",
+  "Énergie (tablette, iPad) : Production prévue et Bilan du jour côte à côte ; Bilan financier inchangé.",
+  "Énergie (tablette) : si tu avais déplacé des cartes sur cette page, elles reprennent leur place d'origine.",
+  "Boutons : un seul bleu au repos, y compris les annonces de Vie de famille."
  ]
 }

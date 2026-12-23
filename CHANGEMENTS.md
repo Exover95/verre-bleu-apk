@@ -1,5 +1,12 @@
 # Verre bleu natif : historique des versions
 
+## 0.6.34 (23/12/2026)
+- Énergie : les câbles ne se recouvrent plus ; « Non mesuré » part plus bas sur l'anneau.
+- Énergie (tablette, iPad) : la courbe « Aujourd'hui » est dans la grande carte, sous la maison.
+- Énergie (tablette, iPad) : Production prévue et Bilan du jour côte à côte ; Bilan financier inchangé.
+- Énergie (tablette) : si tu avais déplacé des cartes sur cette page, elles reprennent leur place d'origine.
+- Boutons : un seul bleu au repos, y compris les annonces de Vie de famille.
+
 ## 0.6.33 (23/12/2026)
 - Énergie : ta maison au milieu (jour et nuit), solaire, réseau EDF et batterie d'un côté, les pièces de l'autre.
 - Énergie : largeur et vitesse des flux selon la puissance ; flux inversé pour la revente à EDF et la charge de la batterie.

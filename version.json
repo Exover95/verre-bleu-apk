@@ -1,12 +1,13 @@
 {
- "code": 80,
- "version": "0.6.31",
+ "code": 82,
+ "version": "0.6.33",
  "apk": "https://raw.githubusercontent.com/Exover95/verre-bleu-apk/main/verre-bleu-natif.apk",
- "sha256": "34997b2d43967d7234589947e2540f698cdac39ff137dc0a5756821d272ff3ea",
- "notes": "Routines : présentation refaite",
+ "sha256": "dc191d81e619bcd32086945f9fabde150708badd32980bf068a5d5c73ae517f0",
+ "notes": "Énergie : la maison et les pièces",
  "details": [
-  "Routines : une carte par thème, une ligne par automatisme (nom court, phrase simple, dernière fois).",
-  "Routines : bouton vert « Activée » ou rouge « Désactivée » sur chaque ligne.",
-  "Routines : toucher le nom ouvre l'explication complète."
+  "Énergie : ta maison au milieu (jour et nuit), solaire, réseau EDF et batterie d'un côté, les pièces de l'autre.",
+  "Énergie : largeur et vitesse des flux selon la puissance ; flux inversé pour la revente à EDF et la charge de la batterie.",
+  "Énergie : bouton Puissance / Coût ; toucher une pièce montre tous ses appareils mesurés.",
+  "Énergie : une prise de mesure ajoutée depuis l'appli s'affiche toute seule dans sa pièce."
  ]
 }

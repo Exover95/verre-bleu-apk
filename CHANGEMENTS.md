@@ -1,5 +1,12 @@
 # Verre bleu natif : historique des versions
 
+## 0.6.33 (23/12/2026)
+- Énergie : ta maison au milieu (jour et nuit), solaire, réseau EDF et batterie d'un côté, les pièces de l'autre.
+- Énergie : largeur et vitesse des flux selon la puissance ; flux inversé pour la revente à EDF et la charge de la batterie.
+- Énergie : bouton Puissance / Coût ; toucher une pièce montre tous ses appareils mesurés.
+- Énergie : une prise de mesure ajoutée depuis l'appli s'affiche toute seule dans sa pièce.
+- (La 0.6.32 n'a pas été publiée.)
+
 ## 0.6.31 (23/12/2026)
 - Routines : une carte par thème, une ligne par automatisme (nom court, phrase simple, dernière fois).
 - Routines : bouton vert « Activée » ou rouge « Désactivée » sur chaque ligne.

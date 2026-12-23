@@ -1,5 +1,15 @@
 # Verre bleu natif : historique des versions
 
+## 0.6.30 (23/12/2026)
+- Portail : « S'ouvre… » / « Se ferme… » en orange pendant le mouvement, « Ouvert » en rouge clignotant.
+- Accueil, Sécurité : s'il y a une alerte, sa cause prend la place de Volets.
+- Météo : nuage en haut, texte dessous. Vie de famille : grandes tuiles, dont « Écrire ».
+- Chauffage : Réglages rapides resserrés, les plages d'aujourd'hui tiennent en entier.
+- Routines : tous les automatismes de la maison par thème, bouton vert « Activée » ou rouge « Désactivée ».
+- Bilan financier : bouton « Journal » avec toutes les lignes, en plein écran.
+- Page Caméras : une photo par seconde pour Avant et Arrière.
+- Musique : boutons Karaoké / Défilant sur une ligne, pochettes corrigées.
+
 ## 0.6.29 (18/12/2026)
 - Annonces : le volume de l'enceinte est mis à 60 % le temps du message puis remis comme avant (même enceinte coupée).
 - Les annonces passent par Home Assistant : elles marchent d'où que tu sois.

@@ -1,13 +1,17 @@
 {
- "code": 78,
- "version": "0.6.29",
+ "code": 79,
+ "version": "0.6.30",
  "apk": "https://raw.githubusercontent.com/Exover95/verre-bleu-apk/main/verre-bleu-natif.apk",
- "sha256": "19231b96756e9167e2ae54a7757d87bae6f96f60f57f023f818e916de4542049",
- "notes": "Annonces à 60 % ; voix Google sur les tablettes",
+ "sha256": "736bd21c68fbd8d7b73b19527bcd1472ccafa86494d0b0bc7c381b63931595d0",
+ "notes": "Portail, Sécurité, Météo, Vie de famille, Routines, caméras",
  "details": [
-  "Annonces : le volume de l'enceinte est mis à 60 % le temps du message puis remis comme avant (même enceinte coupée).",
-  "Les annonces passent par Home Assistant : elles marchent d'où que tu sois.",
-  "Voix de la tablette : même voix que les enceintes Google, phrases enregistrées à l'avance (marche même sans Internet).",
-  "Une nouvelle phrase de la maison est enregistrée dès qu'elle est ajoutée."
+  "Portail : « S'ouvre… » / « Se ferme… » en orange pendant le mouvement, « Ouvert » en rouge clignotant.",
+  "Accueil, Sécurité : s'il y a une alerte, sa cause prend la place de Volets.",
+  "Météo : nuage en haut, texte dessous. Vie de famille : grandes tuiles, dont « Écrire ».",
+  "Chauffage : Réglages rapides resserrés, les plages d'aujourd'hui tiennent en entier.",
+  "Routines : tous les automatismes de la maison par thème, bouton vert « Activée » ou rouge « Désactivée ».",
+  "Bilan financier : bouton « Journal » avec toutes les lignes, en plein écran.",
+  "Page Caméras : une photo par seconde pour Avant et Arrière.",
+  "Musique : boutons Karaoké / Défilant sur une ligne, pochettes corrigées."
  ]
 }

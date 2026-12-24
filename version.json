@@ -1,13 +1,15 @@
 {
- "code": 87,
- "version": "0.6.38",
+ "code": 88,
+ "version": "0.6.39",
  "apk": "https://raw.githubusercontent.com/Exover95/verre-bleu-apk/main/verre-bleu-natif.apk",
- "sha256": "8da28c6d811a4a44fc0cb739194ede79f7eea6362d49bc1942248e5370cf6671",
- "notes": "Écran de veille : 18 scènes de Noël, guirlandes qui clignotent, dessin allégé",
+ "sha256": "4e56bf3a6e4e874a8e7d4dcd70976daeb0402f32d86cb860db5e3d30b899934b",
+ "notes": "Mise à jour réparée et nouveau bilan financier",
  "details": [
-  "Écran de veille : neuf nouvelles scènes de Noël (Père Noël à pied, géant, crèche, bataille de boules de neige, concert, course, renne à réaction, yéti, écureuil volant), 18 en tout.",
-  "Écran de veille : une scène toutes les 15 à 30 secondes, à des endroits et des tailles différents.",
-  "Écran de veille : la guirlande clignote, avec de grands sapins eux aussi illuminés.",
-  "Écran de veille : dessin allégé pour les tablettes lentes (la page cachée derrière n'est plus redessinée)."
+  "Mise à jour : corrige l'erreur « Failed to parse » (la fenêtre d'Android s'ouvrait parfois deux fois, et la deuxième réponse annulait tout).",
+  "Mise à jour : pendant l'installation, le bouton est bloqué et l'appli te dit d'attendre.",
+  "Énergie : le bouton « Bilan financier » est à gauche de Puissance / Coût, et la page arrive de la droite.",
+  "Bilan financier : nouvel écran Jour / Mois / Année / Tout, avec le solde, un graphique et un tableau qu'on peut toucher.",
+  "Bilan financier : ton contrat est lu à chaque ouverture (avant, les tarifs simples pouvaient être utilisés).",
+  "Musique : « À suivre » montre la vraie liste de lecture ; décalage des paroles ; « Même style »."
  ]
 }

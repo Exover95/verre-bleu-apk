@@ -1,5 +1,13 @@
 # Verre bleu natif : historique des versions
 
+## 0.6.39 (24/12/2026)
+- Mise à jour : corrige l'erreur « Failed to parse » (la fenêtre d'Android s'ouvrait parfois deux fois, et la deuxième réponse annulait tout).
+- Mise à jour : pendant l'installation, le bouton est bloqué et l'appli te dit d'attendre.
+- Énergie : le bouton « Bilan financier » est à gauche de Puissance / Coût, et la page arrive de la droite.
+- Bilan financier : nouvel écran Jour / Mois / Année / Tout, avec le solde, un graphique et un tableau qu'on peut toucher.
+- Bilan financier : ton contrat est lu à chaque ouverture (avant, les tarifs simples pouvaient être utilisés).
+- Musique : « À suivre » montre la vraie liste de lecture ; décalage des paroles ; « Même style ».
+
 ## 0.6.38 (24/12/2026)
 - Écran de veille : neuf nouvelles scènes de Noël (Père Noël à pied, géant, crèche, bataille de boules de neige, concert, course, renne à réaction, yéti, écureuil volant), 18 en tout.
 - Écran de veille : une scène toutes les 15 à 30 secondes, à des endroits et des tailles différents.

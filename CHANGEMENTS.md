@@ -1,5 +1,12 @@
 # Verre bleu natif : historique des versions
 
+## 0.6.40 (24/12/2026)
+- Musique : « Suivant » et les autres boutons parlent directement à Music Assistant, le nouveau titre s'affiche tout de suite.
+- Musique : le morceau et les paroles partent quand l'enceinte joue vraiment, puis restent calés dessus.
+- Musique : nouveau bouton « Clip » près des paroles (vidéo sans le son, éteint au départ).
+- Paroles : trois lignes déjà chantées restent affichées au-dessus de la ligne en cours.
+- Écran de veille de Noël : scène finale avec tous les personnages et chanson de Noël sur la tablette (30 secondes, de 9 h à 21 h, une fois par heure ; à couper dans Paramètres).
+
 ## 0.6.39 (24/12/2026)
 - Mise à jour : corrige l'erreur « Failed to parse » (la fenêtre d'Android s'ouvrait parfois deux fois, et la deuxième réponse annulait tout).
 - Mise à jour : pendant l'installation, le bouton est bloqué et l'appli te dit d'attendre.

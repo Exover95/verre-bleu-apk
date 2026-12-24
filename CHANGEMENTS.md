@@ -1,5 +1,11 @@
 # Verre bleu natif : historique des versions
 
+## 0.6.36 (24/12/2026)
+- Écran de veille : le 24 et le 25 décembre, guirlande, sapins, neige et neuf petites scènes, une toutes les 2 minutes environ.
+- Écran de veille : les autres jours, l'animation suit la météo (neige, pluie, nuages, nuit claire, soleil et mélanges).
+- Écran de veille : les textes restent lisibles, l'animation s'efface autour d'eux.
+- Paramètres → Animations → « Écran de veille » : pour couper l'animation sur cet appareil.
+
 ## 0.6.35 (24/12/2026)
 - Mise à jour : le pourcentage et une barre s'affichent pendant le téléchargement.
 - Mise à jour : après une coupure du Wi-Fi, le téléchargement reprend où il en était.

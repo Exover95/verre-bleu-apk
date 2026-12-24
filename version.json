@@ -1,14 +1,13 @@
 {
- "code": 84,
- "version": "0.6.35",
+ "code": 85,
+ "version": "0.6.36",
  "apk": "https://raw.githubusercontent.com/Exover95/verre-bleu-apk/main/verre-bleu-natif.apk",
- "sha256": "9c348e2a1ed5b9a0e8ade5da518b58ac8f1d3d943eddc32654ef0e36f85af44c",
- "notes": "Mise à jour de l'appli : avancement affiché, reprise après une coupure",
+ "sha256": "9fe8318a55ffddc6bcf3ef24411af16fb00457d63d4d8d4a35a5e80b0433f358",
+ "notes": "Écran de veille animé : Noël les 24 et 25 décembre, sinon la météo",
  "details": [
-  "Mise à jour : le pourcentage et une barre s'affichent pendant le téléchargement.",
-  "Mise à jour : après une coupure du Wi-Fi, le téléchargement reprend où il en était.",
-  "Mise à jour : si la fenêtre d'Android ne s'affiche pas, l'appli la rouvre ou propose « Ouvrir la fenêtre ».",
-  "Mise à jour : en cas d'échec, la raison est écrite.",
-  "Mise à jour : l'écran de veille ne se déclenche plus pendant l'opération."
+  "Écran de veille : le 24 et le 25 décembre, guirlande, sapins, neige et neuf petites scènes, une toutes les 2 minutes environ.",
+  "Écran de veille : les autres jours, l'animation suit la météo (neige, pluie, nuages, nuit claire, soleil et mélanges).",
+  "Écran de veille : les textes restent lisibles, l'animation s'efface autour d'eux.",
+  "Paramètres → Animations → « Écran de veille » : pour couper l'animation sur cet appareil."
  ]
 }

@@ -1,5 +1,12 @@
 # Verre bleu natif : historique des versions
 
+## 0.6.35 (24/12/2026)
+- Mise à jour : le pourcentage et une barre s'affichent pendant le téléchargement.
+- Mise à jour : après une coupure du Wi-Fi, le téléchargement reprend où il en était.
+- Mise à jour : si la fenêtre d'Android ne s'affiche pas, l'appli la rouvre ou propose « Ouvrir la fenêtre ».
+- Mise à jour : en cas d'échec, la raison est écrite.
+- Mise à jour : l'écran de veille ne se déclenche plus pendant l'opération.
+
 ## 0.6.34 (23/12/2026)
 - Énergie : les câbles ne se recouvrent plus ; « Non mesuré » part plus bas sur l'anneau.
 - Énergie (tablette, iPad) : la courbe « Aujourd'hui » est dans la grande carte, sous la maison.

@@ -1,14 +1,14 @@
 {
- "code": 83,
- "version": "0.6.34",
+ "code": 84,
+ "version": "0.6.35",
  "apk": "https://raw.githubusercontent.com/Exover95/verre-bleu-apk/main/verre-bleu-natif.apk",
- "sha256": "25bc61dbcacb430c33d3a23471436bbbba308c9068bb201365a7bb315a96032f",
- "notes": "Énergie : câbles dégagés, courbe du jour sous la maison",
+ "sha256": "9c348e2a1ed5b9a0e8ade5da518b58ac8f1d3d943eddc32654ef0e36f85af44c",
+ "notes": "Mise à jour de l'appli : avancement affiché, reprise après une coupure",
  "details": [
-  "Énergie : les câbles ne se recouvrent plus ; « Non mesuré » part plus bas sur l'anneau.",
-  "Énergie (tablette, iPad) : la courbe « Aujourd'hui » est dans la grande carte, sous la maison.",
-  "Énergie (tablette, iPad) : Production prévue et Bilan du jour côte à côte ; Bilan financier inchangé.",
-  "Énergie (tablette) : si tu avais déplacé des cartes sur cette page, elles reprennent leur place d'origine.",
-  "Boutons : un seul bleu au repos, y compris les annonces de Vie de famille."
+  "Mise à jour : le pourcentage et une barre s'affichent pendant le téléchargement.",
+  "Mise à jour : après une coupure du Wi-Fi, le téléchargement reprend où il en était.",
+  "Mise à jour : si la fenêtre d'Android ne s'affiche pas, l'appli la rouvre ou propose « Ouvrir la fenêtre ».",
+  "Mise à jour : en cas d'échec, la raison est écrite.",
+  "Mise à jour : l'écran de veille ne se déclenche plus pendant l'opération."
  ]
 }

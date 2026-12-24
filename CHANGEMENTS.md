@@ -1,5 +1,12 @@
 # Verre bleu natif : historique des versions
 
+## 0.6.41 (24/12/2026)
+- Écran de veille : dessin allégé, surtout pour la Hikvision (personnages gardés en images, la page cachée derrière ne travaille plus).
+- Écran de veille de Noël : quatorze numéros où tout le monde se mélange (danse, pyramide, jongleurs, parachutes, balançoires…), de un à huit personnages.
+- Écran de veille de Noël : huit grands tableaux (équilibristes sur un fil, petit train de cadeaux, manège, patinoire, atelier, cheminée, boule à neige, village).
+- Écran de veille de Noël : six nouvelles scènes de crèche, sept en tout.
+- Écran de veille de Noël : les scènes jouent aussi sur les cartes, devant les photos et dans le ciel ; un seul Père Noël à la fois ; presque plus de pause.
+
 ## 0.6.40 (24/12/2026)
 - Musique : « Suivant » et les autres boutons parlent directement à Music Assistant, le nouveau titre s'affiche tout de suite.
 - Musique : le morceau et les paroles partent quand l'enceinte joue vraiment, puis restent calés dessus.

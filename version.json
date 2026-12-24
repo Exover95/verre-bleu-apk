@@ -1,14 +1,14 @@
 {
- "code": 89,
- "version": "0.6.40",
+ "code": 90,
+ "version": "0.6.41",
  "apk": "https://raw.githubusercontent.com/Exover95/verre-bleu-apk/main/verre-bleu-natif.apk",
- "sha256": "fd63ddfa87d4e86c2489a0ffb92c81add01ad8d21ff50067c3a3ddb70ef7d89e",
- "notes": "Musique : enceinte et écran calés, clips",
+ "sha256": "316cd289cc33d9516faf133403db8aad952758475692b19d0c651581b826c40f",
+ "notes": "Veille de Noël : tout le monde se mélange, dessin allégé",
  "details": [
-  "Musique : « Suivant » et les autres boutons parlent directement à Music Assistant, le nouveau titre s'affiche tout de suite.",
-  "Musique : le morceau et les paroles partent quand l'enceinte joue vraiment, puis restent calés dessus.",
-  "Musique : nouveau bouton « Clip » près des paroles (vidéo sans le son, éteint au départ).",
-  "Paroles : trois lignes déjà chantées restent affichées au-dessus de la ligne en cours.",
-  "Écran de veille de Noël : scène finale avec tous les personnages et chanson de Noël sur la tablette (30 secondes, de 9 h à 21 h, une fois par heure ; à couper dans Paramètres)."
+  "Écran de veille : dessin allégé, surtout pour la Hikvision (personnages gardés en images, la page cachée derrière ne travaille plus).",
+  "Écran de veille de Noël : quatorze numéros où tout le monde se mélange (danse, pyramide, jongleurs, parachutes, balançoires…), de un à huit personnages.",
+  "Écran de veille de Noël : huit grands tableaux (équilibristes sur un fil, petit train de cadeaux, manège, patinoire, atelier, cheminée, boule à neige, village).",
+  "Écran de veille de Noël : six nouvelles scènes de crèche, sept en tout.",
+  "Écran de veille de Noël : les scènes jouent aussi sur les cartes, devant les photos et dans le ciel ; un seul Père Noël à la fois ; presque plus de pause."
  ]
 }

@@ -1,14 +1,14 @@
 {
- "code": 90,
- "version": "0.6.41",
+ "code": 91,
+ "version": "0.6.42",
  "apk": "https://raw.githubusercontent.com/Exover95/verre-bleu-apk/main/verre-bleu-natif.apk",
- "sha256": "316cd289cc33d9516faf133403db8aad952758475692b19d0c651581b826c40f",
- "notes": "Veille de Noël : tout le monde se mélange, dessin allégé",
+ "sha256": "e442edeb8395572a94921a87d1e4ae4e0b6764f077d18324042f7ccf9d514fdf",
+ "notes": "La nuit de Noël : le film de la crèche à 23 h 58, la grande scène à minuit",
  "details": [
-  "Écran de veille : dessin allégé, surtout pour la Hikvision (personnages gardés en images, la page cachée derrière ne travaille plus).",
-  "Écran de veille de Noël : quatorze numéros où tout le monde se mélange (danse, pyramide, jongleurs, parachutes, balançoires…), de un à huit personnages.",
-  "Écran de veille de Noël : huit grands tableaux (équilibristes sur un fil, petit train de cadeaux, manège, patinoire, atelier, cheminée, boule à neige, village).",
-  "Écran de veille de Noël : six nouvelles scènes de crèche, sept en tout.",
-  "Écran de veille de Noël : les scènes jouent aussi sur les cartes, devant les photos et dans le ciel ; un seul Père Noël à la fois ; presque plus de pause."
+  "Écran de veille, ce soir à 23 h 58 : les infos s'effacent et le film de la crèche se joue sur tout l'écran (désert, route de Bethléem, bergerie, anges, rois mages, étable).",
+  "À minuit, une seule fois : le traîneau atterrit, le Père Noël lance ses cadeaux, la chorale chante devant une caméra, le pain d'épice géant sort du sol, « Joyeux Noël » grandit, puis le Père Noël s'envole.",
+  "Nouvelle scène au coin du feu : cheminée, sapin et enfants qui ouvrent leurs cadeaux.",
+  "Avant minuit, le film complet de la crèche passe de temps en temps ; après minuit, seulement la crèche jusqu'à 8 h.",
+  "La chanson de Noël se joue une seule fois, à minuit (à couper dans Paramètres → Animations)."
  ]
 }

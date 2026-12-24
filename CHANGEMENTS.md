@@ -1,5 +1,12 @@
 # Verre bleu natif : historique des versions
 
+## 0.6.42 (24/12/2026)
+- Écran de veille, ce soir à 23 h 58 : les infos s'effacent et le film de la crèche se joue sur tout l'écran (désert, route de Bethléem, bergerie, anges, rois mages, étable).
+- À minuit, une seule fois : le traîneau atterrit, le Père Noël lance ses cadeaux, la chorale chante devant une caméra, le pain d'épice géant sort du sol, « Joyeux Noël » grandit, puis le Père Noël s'envole.
+- Nouvelle scène au coin du feu : cheminée, sapin et enfants qui ouvrent leurs cadeaux.
+- Avant minuit, le film complet de la crèche passe de temps en temps ; après minuit, seulement la crèche jusqu'à 8 h.
+- La chanson de Noël se joue une seule fois, à minuit (à couper dans Paramètres → Animations).
+
 ## 0.6.41 (24/12/2026)
 - Écran de veille : dessin allégé, surtout pour la Hikvision (personnages gardés en images, la page cachée derrière ne travaille plus).
 - Écran de veille de Noël : quatorze numéros où tout le monde se mélange (danse, pyramide, jongleurs, parachutes, balançoires…), de un à huit personnages.

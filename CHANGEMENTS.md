@@ -1,5 +1,12 @@
 # Verre bleu natif : historique des versions
 
+## 0.6.38 (24/12/2026)
+- Écran de veille : neuf nouvelles scènes de Noël (Père Noël à pied, géant, crèche, bataille de boules de neige, concert, course, renne à réaction, yéti, écureuil volant), 18 en tout.
+- Écran de veille : une scène toutes les 15 à 30 secondes, à des endroits et des tailles différents.
+- Écran de veille : la guirlande clignote, avec de grands sapins eux aussi illuminés.
+- Écran de veille : dessin allégé pour les tablettes lentes (la page cachée derrière n'est plus redessinée).
+- (La 0.6.37 n'a pas été publiée.)
+
 ## 0.6.36 (24/12/2026)
 - Écran de veille : le 24 et le 25 décembre, guirlande, sapins, neige et neuf petites scènes, une toutes les 2 minutes environ.
 - Écran de veille : les autres jours, l'animation suit la météo (neige, pluie, nuages, nuit claire, soleil et mélanges).

@@ -1,13 +1,13 @@
 {
- "code": 85,
- "version": "0.6.36",
+ "code": 87,
+ "version": "0.6.38",
  "apk": "https://raw.githubusercontent.com/Exover95/verre-bleu-apk/main/verre-bleu-natif.apk",
- "sha256": "9fe8318a55ffddc6bcf3ef24411af16fb00457d63d4d8d4a35a5e80b0433f358",
- "notes": "Écran de veille animé : Noël les 24 et 25 décembre, sinon la météo",
+ "sha256": "8da28c6d811a4a44fc0cb739194ede79f7eea6362d49bc1942248e5370cf6671",
+ "notes": "Écran de veille : 18 scènes de Noël, guirlandes qui clignotent, dessin allégé",
  "details": [
-  "Écran de veille : le 24 et le 25 décembre, guirlande, sapins, neige et neuf petites scènes, une toutes les 2 minutes environ.",
-  "Écran de veille : les autres jours, l'animation suit la météo (neige, pluie, nuages, nuit claire, soleil et mélanges).",
-  "Écran de veille : les textes restent lisibles, l'animation s'efface autour d'eux.",
-  "Paramètres → Animations → « Écran de veille » : pour couper l'animation sur cet appareil."
+  "Écran de veille : neuf nouvelles scènes de Noël (Père Noël à pied, géant, crèche, bataille de boules de neige, concert, course, renne à réaction, yéti, écureuil volant), 18 en tout.",
+  "Écran de veille : une scène toutes les 15 à 30 secondes, à des endroits et des tailles différents.",
+  "Écran de veille : la guirlande clignote, avec de grands sapins eux aussi illuminés.",
+  "Écran de veille : dessin allégé pour les tablettes lentes (la page cachée derrière n'est plus redessinée)."
  ]
 }

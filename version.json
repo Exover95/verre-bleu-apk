@@ -1,13 +1,12 @@
 {
- "code": 93,
- "version": "0.6.44",
+ "code": 94,
+ "version": "0.6.45",
  "apk": "https://raw.githubusercontent.com/Exover95/verre-bleu-apk/main/verre-bleu-natif.apk",
- "sha256": "49c482d7fbc89ec42b72324c22a31e34b62151ddf73a90deb882bd9fec30b97d",
- "notes": "Portier : l'âge réel des photos",
+ "sha256": "adbd9d79a574acea1dbac9f1b57855e3357b4646885574cbd9d085fbb8d9cde0",
+ "notes": "Musique : platine agrandie, paroles plus claires",
  "details": [
-  "Portier : chaque photo affiche son âge réel, avec une pastille verte (récente), orange (en retard) ou rouge (bloquée).",
-  "Portier : une vieille photo reste visible, mais marquée « Photo ancienne », sur l'Accueil, la page Caméras et l'écran de veille.",
-  "Portier : toutes les tablettes partagent les mêmes demandes, plus espacées quand il ne répond pas.",
-  "L'interphone passe en premier : aucune autre photo n'est demandée pendant une sonnerie ou un appel."
+  "Musique : la platine prend toute la place libre sur tablette, le grand vide a disparu.",
+  "Musique : en karaoké, les paroles déjà chantées sont plus claires et se lisent de loin.",
+  "Musique : en mode Défilant, les lignes éloignées sont plus claires aussi."
  ]
 }

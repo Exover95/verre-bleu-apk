@@ -1,5 +1,10 @@
 # Verre bleu natif : historique des versions
 
+## 0.6.45 (25/12/2026)
+- Musique : la platine prend toute la place libre sur tablette, le grand vide a disparu.
+- Musique : en karaoké, les paroles déjà chantées sont plus claires et se lisent de loin.
+- Musique : en mode Défilant, les lignes éloignées sont plus claires aussi.
+
 ## 0.6.44 (25/12/2026)
 - Portier : chaque photo affiche son âge réel, avec une pastille verte (récente), orange (en retard) ou rouge (bloquée).
 - Portier : une vieille photo reste visible, mais marquée « Photo ancienne », sur l'Accueil, la page Caméras et l'écran de veille.

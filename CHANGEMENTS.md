@@ -1,5 +1,12 @@
 # Verre bleu natif : historique des versions
 
+## 0.6.47 (25/12/2026)
+- Écran de veille du 31 décembre, dès 18 h : une fête sur un toit-terrasse, avec saxophone, danse, toasts, cotillons, enfants, chien et chat.
+- À 23 h 57, la fête prend tout l'écran. Les douze dernières secondes sont comptées à voix haute par une vraie foule, puis « Bonne année 2027 » et le feu d'artifice.
+- Les infos reviennent à 0 h 01 et la fête continue jusqu'à 0 h 30. Le 1er janvier, le soleil se lève sur la terrasse.
+- Paramètres → Animations : un interrupteur coupe la voix du décompte.
+- Son du décompte : « BONNEANNEE » de thorvandahl, freesound.org/s/383366, licence CC BY 4.0.
+
 ## 0.6.46 (25/12/2026)
 - Chauffage : nouvelle carte « Programmation de la semaine », RDC et étage ensemble, températures écrites dans les bandes.
 - Chauffage : jours regroupés en « Lundi / Vendredi », « Samedi / Dimanche » ou « Tous les jours » ; un jour différent, et chaque jour a sa ligne.

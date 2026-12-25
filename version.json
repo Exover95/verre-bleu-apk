@@ -1,12 +1,13 @@
 {
- "code": 94,
- "version": "0.6.45",
+ "code": 95,
+ "version": "0.6.46",
  "apk": "https://raw.githubusercontent.com/Exover95/verre-bleu-apk/main/verre-bleu-natif.apk",
- "sha256": "adbd9d79a574acea1dbac9f1b57855e3357b4646885574cbd9d085fbb8d9cde0",
- "notes": "Musique : platine agrandie, paroles plus claires",
+ "sha256": "d8207ac4011923aa909c654ea19f72f30f77ed3419a1eeccd3472e463aa56ec8",
+ "notes": "Chauffage : programmation de la semaine plus claire",
  "details": [
-  "Musique : la platine prend toute la place libre sur tablette, le grand vide a disparu.",
-  "Musique : en karaoké, les paroles déjà chantées sont plus claires et se lisent de loin.",
-  "Musique : en mode Défilant, les lignes éloignées sont plus claires aussi."
+  "Chauffage : nouvelle carte « Programmation de la semaine », RDC et étage ensemble, températures écrites dans les bandes.",
+  "Chauffage : jours regroupés en « Lundi / Vendredi », « Samedi / Dimanche » ou « Tous les jours » ; un jour différent, et chaque jour a sa ligne.",
+  "Chauffage : toucher une ligne modifie tous ses jours d'un coup, toujours avec confirmation avant l'envoi à la chaudière.",
+  "Téléphone : la carte n'est plus repliée, tout se voit directement."
  ]
 }

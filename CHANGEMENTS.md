@@ -1,5 +1,11 @@
 # Verre bleu natif : historique des versions
 
+## 0.6.46 (25/12/2026)
+- Chauffage : nouvelle carte « Programmation de la semaine », RDC et étage ensemble, températures écrites dans les bandes.
+- Chauffage : jours regroupés en « Lundi / Vendredi », « Samedi / Dimanche » ou « Tous les jours » ; un jour différent, et chaque jour a sa ligne.
+- Chauffage : toucher une ligne modifie tous ses jours d'un coup, toujours avec confirmation avant l'envoi à la chaudière.
+- Téléphone : la carte n'est plus repliée, tout se voit directement.
+
 ## 0.6.45 (25/12/2026)
 - Musique : la platine prend toute la place libre sur tablette, le grand vide a disparu.
 - Musique : en karaoké, les paroles déjà chantées sont plus claires et se lisent de loin.

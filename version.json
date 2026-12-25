@@ -1,15 +1,13 @@
 {
- "code": 92,
- "version": "0.6.43",
+ "code": 93,
+ "version": "0.6.44",
  "apk": "https://raw.githubusercontent.com/Exover95/verre-bleu-apk/main/verre-bleu-natif.apk",
- "sha256": "eee49116afb569bb72699a0184838f0c2341d08555d36cd572103ad20a9a4cfe",
- "notes": "Musique : une chanson différente sur chaque enceinte",
+ "sha256": "49c482d7fbc89ec42b72324c22a31e34b62151ddf73a90deb882bd9fec30b97d",
+ "notes": "Portier : l'âge réel des photos",
  "details": [
-  "Musique : une chanson différente sur chaque enceinte. Tu touches une enceinte pour la commander, les autres continuent.",
-  "Musique : chaque enceinte affiche la chanson qu'elle joue.",
-  "Musique : « Jouer ensemble… » pour cocher les enceintes qui jouent la même chose, puis valider.",
-  "Musique : appui long sur une enceinte pour y déplacer la musique en cours, avec confirmation. « Cet appareil » fonctionne pareil.",
-  "Accueil : la barre Musique montre l'enceinte qui joue ; la toucher ouvre la page sur elle.",
-  "« Cuisine » s'appelle maintenant « HomePod cuisine »."
+  "Portier : chaque photo affiche son âge réel, avec une pastille verte (récente), orange (en retard) ou rouge (bloquée).",
+  "Portier : une vieille photo reste visible, mais marquée « Photo ancienne », sur l'Accueil, la page Caméras et l'écran de veille.",
+  "Portier : toutes les tablettes partagent les mêmes demandes, plus espacées quand il ne répond pas.",
+  "L'interphone passe en premier : aucune autre photo n'est demandée pendant une sonnerie ou un appel."
  ]
 }

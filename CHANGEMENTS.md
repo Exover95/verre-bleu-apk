@@ -1,5 +1,11 @@
 # Verre bleu natif : historique des versions
 
+## 0.6.44 (25/12/2026)
+- Portier : chaque photo affiche son âge réel, avec une pastille verte (récente), orange (en retard) ou rouge (bloquée).
+- Portier : une vieille photo reste visible, mais marquée « Photo ancienne », sur l'Accueil, la page Caméras et l'écran de veille.
+- Portier : toutes les tablettes partagent les mêmes demandes, plus espacées quand il ne répond pas.
+- L'interphone passe en premier : aucune autre photo n'est demandée pendant une sonnerie ou un appel.
+
 ## 0.6.43 (25/12/2026)
 - Musique : une chanson différente sur chaque enceinte. Tu touches une enceinte pour la commander, les autres continuent.
 - Musique : chaque enceinte affiche la chanson qu'elle joue.

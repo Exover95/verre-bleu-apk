@@ -1,5 +1,13 @@
 # Verre bleu natif : historique des versions
 
+## 0.6.43 (25/12/2026)
+- Musique : une chanson différente sur chaque enceinte. Tu touches une enceinte pour la commander, les autres continuent.
+- Musique : chaque enceinte affiche la chanson qu'elle joue.
+- Musique : « Jouer ensemble… » pour cocher les enceintes qui jouent la même chose, puis valider.
+- Musique : appui long sur une enceinte pour y déplacer la musique en cours, avec confirmation. « Cet appareil » fonctionne pareil.
+- Accueil : la barre Musique montre l'enceinte qui joue ; la toucher ouvre la page sur elle.
+- « Cuisine » s'appelle maintenant « HomePod cuisine ».
+
 ## 0.6.42 (24/12/2026)
 - Écran de veille, ce soir à 23 h 58 : les infos s'effacent et le film de la crèche se joue sur tout l'écran (désert, route de Bethléem, bergerie, anges, rois mages, étable).
 - À minuit, une seule fois : le traîneau atterrit, le Père Noël lance ses cadeaux, la chorale chante devant une caméra, le pain d'épice géant sort du sol, « Joyeux Noël » grandit, puis le Père Noël s'envole.

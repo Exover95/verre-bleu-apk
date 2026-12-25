@@ -1,14 +1,15 @@
 {
- "code": 91,
- "version": "0.6.42",
+ "code": 92,
+ "version": "0.6.43",
  "apk": "https://raw.githubusercontent.com/Exover95/verre-bleu-apk/main/verre-bleu-natif.apk",
- "sha256": "e442edeb8395572a94921a87d1e4ae4e0b6764f077d18324042f7ccf9d514fdf",
- "notes": "La nuit de Noël : le film de la crèche à 23 h 58, la grande scène à minuit",
+ "sha256": "eee49116afb569bb72699a0184838f0c2341d08555d36cd572103ad20a9a4cfe",
+ "notes": "Musique : une chanson différente sur chaque enceinte",
  "details": [
-  "Écran de veille, ce soir à 23 h 58 : les infos s'effacent et le film de la crèche se joue sur tout l'écran (désert, route de Bethléem, bergerie, anges, rois mages, étable).",
-  "À minuit, une seule fois : le traîneau atterrit, le Père Noël lance ses cadeaux, la chorale chante devant une caméra, le pain d'épice géant sort du sol, « Joyeux Noël » grandit, puis le Père Noël s'envole.",
-  "Nouvelle scène au coin du feu : cheminée, sapin et enfants qui ouvrent leurs cadeaux.",
-  "Avant minuit, le film complet de la crèche passe de temps en temps ; après minuit, seulement la crèche jusqu'à 8 h.",
-  "La chanson de Noël se joue une seule fois, à minuit (à couper dans Paramètres → Animations)."
+  "Musique : une chanson différente sur chaque enceinte. Tu touches une enceinte pour la commander, les autres continuent.",
+  "Musique : chaque enceinte affiche la chanson qu'elle joue.",
+  "Musique : « Jouer ensemble… » pour cocher les enceintes qui jouent la même chose, puis valider.",
+  "Musique : appui long sur une enceinte pour y déplacer la musique en cours, avec confirmation. « Cet appareil » fonctionne pareil.",
+  "Accueil : la barre Musique montre l'enceinte qui joue ; la toucher ouvre la page sur elle.",
+  "« Cuisine » s'appelle maintenant « HomePod cuisine »."
  ]
 }

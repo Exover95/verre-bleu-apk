@@ -1,5 +1,10 @@
 # Verre bleu natif : historique des versions
 
+## 0.6.48 (25/12/2026)
+- Écran de veille, 3 et 6 janvier : la galette des Rois. Toute la famille est à table, le garçon annonce les parts sous la nappe, et celui qui trouve la fève est couronné.
+- Écran de veille, 2 février : la Chandeleur. Les crêpes sautent, papa en rate une, et le garçon réussit la sienne avec une pièce d'or dans la main.
+- Le chat de l'écran de veille ne cache plus aucun horaire.
+
 ## 0.6.47 (25/12/2026)
 - Écran de veille du 31 décembre, dès 18 h : une fête sur un toit-terrasse, avec saxophone, danse, toasts, cotillons, enfants, chien et chat.
 - À 23 h 57, la fête prend tout l'écran. Les douze dernières secondes sont comptées à voix haute par une vraie foule, puis « Bonne année 2027 » et le feu d'artifice.

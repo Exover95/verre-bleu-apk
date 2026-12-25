@@ -1,13 +1,12 @@
 {
- "code": 96,
- "version": "0.6.47",
+ "code": 97,
+ "version": "0.6.48",
  "apk": "https://raw.githubusercontent.com/Exover95/verre-bleu-apk/main/verre-bleu-natif.apk",
- "sha256": "90b6548b53339d075a03f5c0577ae6f899bb26dabc8361e4fd04b4f53c71f2d0",
- "notes": "Écran de veille : la fête du Nouvel An",
+ "sha256": "00e254d94035602a97e7bb2b813610b5c1c229ed2c67c396b39f59e9accc76db",
+ "notes": "Écran de veille : la galette des Rois et la Chandeleur",
  "details": [
-  "Écran de veille du 31 décembre, dès 18 h : une fête sur un toit-terrasse, avec saxophone, danse, toasts, cotillons, enfants, chien et chat.",
-  "À 23 h 57, la fête prend tout l'écran. Les douze dernières secondes sont comptées à voix haute par une vraie foule, puis « Bonne année 2027 » et le feu d'artifice.",
-  "Les infos reviennent à 0 h 01 et la fête continue jusqu'à 0 h 30. Le 1er janvier, le soleil se lève sur la terrasse.",
-  "Paramètres → Animations : un interrupteur coupe la voix du décompte."
+  "Écran de veille, 3 et 6 janvier : la galette des Rois. Toute la famille est à table, le garçon annonce les parts sous la nappe, et celui qui trouve la fève est couronné.",
+  "Écran de veille, 2 février : la Chandeleur. Les crêpes sautent, papa en rate une, et le garçon réussit la sienne avec une pièce d'or dans la main.",
+  "Le chat de l'écran de veille ne cache plus aucun horaire."
  ]
 }

@@ -1,5 +1,14 @@
 # Verre bleu natif : historique des versions
 
+## 0.6.51 (26/12/2026)
+- Réseau de la maison, entièrement refait : vue générale, topologie complète, appareils, performances et historique, avec des équipements dessinés.
+- Topologie : zoom à deux doigts, déplacement, plein écran, branches repliables, vues Complet, Compact et Anomalies.
+- Bouton « Diagnostiquer » : dit si le problème vient d'Internet, du réseau de la maison, du NAS, d'un service ou d'un appareil.
+- Performances : réception, envoi, latence, gigue et pertes sur 1 h, 24 h et 7 j, test de débit à la demande.
+- Historique : connexions, déconnexions, nouveaux appareils, coupures et leur durée, bilan sur 1, 7 et 30 jours.
+- Routeurs ASUS lus directement, en plus du Netgear.
+- Noms, pièces, rattachements et mots de passe déjà enregistrés sont conservés.
+
 ## 0.6.50 (26/12/2026)
 - Anniversaires : règle les dates dans Paramètres → Animations → Anniversaires, une fois sur chaque tablette. Ce jour-là : gâteau, bougies, cadeau et banderole au prénom.
 - Nouvelles animations : poisson d'avril, premier pas sur la Lune (21 juillet), fête des grands-mères et fête des grands-pères.

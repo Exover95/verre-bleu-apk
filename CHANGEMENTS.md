@@ -1,5 +1,12 @@
 # Verre bleu natif : historique des versions
 
+## 0.6.49 (26/12/2026)
+- Écran de veille : une animation pour douze fêtes de plus, de Mardi gras au 11 novembre, avec de la vie aussi en hauteur, à côté de l'heure et sur les cartes.
+- Rois : les mages suivent l'étoile et offrent l'or, l'encens et la myrrhe, puis la galette. Chandeleur : la Présentation de Jésus au Temple, puis les crêpes.
+- Pâques : la Cène, les trois croix, le tombeau ouvert au lever du soleil, puis les cloches et les œufs. Toussaint : cinq saints dans leurs vitraux, puis les chrysanthèmes.
+- 14 juillet : la prise de la Bastille, puis Marianne présente la Déclaration des droits de l'homme.
+- Les bras des personnages se balancent naturellement quand ils marchent.
+
 ## 0.6.48 (25/12/2026)
 - Écran de veille, 3 et 6 janvier : la galette des Rois. Toute la famille est à table, le garçon annonce les parts sous la nappe, et celui qui trouve la fève est couronné.
 - Écran de veille, 2 février : la Chandeleur. Les crêpes sautent, papa en rate une, et le garçon réussit la sienne avec une pièce d'or dans la main.

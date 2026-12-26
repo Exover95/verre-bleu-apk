@@ -1,5 +1,11 @@
 # Verre bleu natif : historique des versions
 
+## 0.6.50 (26/12/2026)
+- Anniversaires : règle les dates dans Paramètres → Animations → Anniversaires, une fois sur chaque tablette. Ce jour-là : gâteau, bougies, cadeau et banderole au prénom.
+- Nouvelles animations : poisson d'avril, premier pas sur la Lune (21 juillet), fête des grands-mères et fête des grands-pères.
+- Rameaux, Vendredi saint, Ascension, Pentecôte et Assomption ont chacun leur tableau.
+- Chaque animation de fête se joue une fois, puis laisse 5 minutes de calme. Noël et le Nouvel An ne changent pas.
+
 ## 0.6.49 (26/12/2026)
 - Écran de veille : une animation pour douze fêtes de plus, de Mardi gras au 11 novembre, avec de la vie aussi en hauteur, à côté de l'heure et sur les cartes.
 - Rois : les mages suivent l'étoile et offrent l'or, l'encens et la myrrhe, puis la galette. Chandeleur : la Présentation de Jésus au Temple, puis les crêpes.

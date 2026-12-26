@@ -1,14 +1,13 @@
 {
- "code": 98,
- "version": "0.6.49",
+ "code": 99,
+ "version": "0.6.50",
  "apk": "https://raw.githubusercontent.com/Exover95/verre-bleu-apk/main/verre-bleu-natif.apk",
- "sha256": "48b924fb6521eea98ff5e484ad404e0e1aa25a8152791e081ef4e06287c7e7ab",
- "notes": "Écran de veille : toutes les fêtes de l'année",
+ "sha256": "26e53271cc6ddc2a70572977fd5261757f6fc6b52f5089ddd6ffe9e2f5503a1d",
+ "notes": "Écran de veille : anniversaires, nouvelles fêtes et 5 minutes de calme",
  "details": [
-  "Écran de veille : une animation pour douze fêtes de plus, de Mardi gras au 11 novembre, avec de la vie aussi en hauteur, à côté de l'heure et sur les cartes.",
-  "Rois : les mages suivent l'étoile et offrent l'or, l'encens et la myrrhe, puis la galette. Chandeleur : la Présentation de Jésus au Temple, puis les crêpes.",
-  "Pâques : la Cène, les trois croix, le tombeau ouvert au lever du soleil, puis les cloches et les œufs. Toussaint : cinq saints dans leurs vitraux, puis les chrysanthèmes.",
-  "14 juillet : la prise de la Bastille, puis Marianne présente la Déclaration des droits de l'homme.",
-  "Les bras des personnages se balancent naturellement quand ils marchent."
+  "Anniversaires : règle les dates dans Paramètres → Animations → Anniversaires, une fois sur chaque tablette. Ce jour-là : gâteau, bougies, cadeau et banderole au prénom.",
+  "Nouvelles animations : poisson d'avril, premier pas sur la Lune (21 juillet), fête des grands-mères et fête des grands-pères.",
+  "Rameaux, Vendredi saint, Ascension, Pentecôte et Assomption ont chacun leur tableau.",
+  "Chaque animation de fête se joue une fois, puis laisse 5 minutes de calme. Noël et le Nouvel An ne changent pas."
  ]
 }

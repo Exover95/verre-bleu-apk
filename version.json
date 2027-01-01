@@ -1,0 +1,11 @@
+{
+ "code": 125,
+ "version": "0.6.76",
+ "apk": "https://raw.githubusercontent.com/Exover95/verre-bleu-apk/main/verre-bleu-natif.apk",
+ "sha256": "bdc1b64867412246131ba278695ff86afb395e2008fa4f5a137af70c811f6ee7",
+ "notes": "Volets et garage en direct sur la page Énergie",
+ "details": [
+  "Page Énergie : les volets et la porte de garage de la maison montrent leur vrai état, et bougent en direct, de jour comme de nuit.",
+  "Page Volets : les volets fermés sont maintenant vraiment anthracite de jour, sur les deux façades et dans les petites fenêtres."
+ ]
+}
